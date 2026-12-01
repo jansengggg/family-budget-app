@@ -13,3 +13,6 @@
 
 /* v1.7 account security */
 .mfa-locked .fb-help{display:none!important}.mfa-secret{display:block;overflow-wrap:anywhere;user-select:all;padding:12px;background:#eef3f0;color:#173e32;border-radius:8px}.card hr{margin:20px 0;border:0;border-top:1px solid #dbe6df}#factorPanel,#auditPanel{margin-top:16px}#factorPanel .flex{margin:8px 0;flex-wrap:wrap}
+
+/* v1.7.1 MFA QR */
+.mfa-qr{display:block;width:240px;height:240px;max-width:100%;object-fit:contain;background:white;padding:12px;box-sizing:content-box;border:1px solid #dbe6df;border-radius:10px;margin:14px 0;image-rendering:pixelated}#factorPanel details{margin:12px 0}#factorPanel summary{cursor:pointer;font-weight:600}#factorPanel details .mfa-secret{margin-top:8px}@media(max-width:400px){.mfa-qr{box-sizing:border-box;height:auto;aspect-ratio:1}}
