@@ -16,3 +16,12 @@
 
 /* v1.7.1 MFA QR */
 .mfa-qr{display:block;width:240px;height:240px;max-width:100%;object-fit:contain;background:white;padding:12px;box-sizing:content-box;border:1px solid #dbe6df;border-radius:10px;margin:14px 0;image-rendering:pixelated}#factorPanel details{margin:12px 0}#factorPanel summary{cursor:pointer;font-weight:600}#factorPanel details .mfa-secret{margin-top:8px}@media(max-width:400px){.mfa-qr{box-sizing:border-box;height:auto;aspect-ratio:1}}
+
+/* v1.8 assistant */
+.fb-ai-expanded{width:min(760px,calc(100vw - 36px));max-height:calc(100dvh - 90px)}
+.fb-ai-expanded .fb-ai-content{height:min(520px,48dvh)}
+.fb-ai-consent{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.4;margin-top:8px}
+.fb-ai-consent input{width:auto;flex:none}
+.fb-ai-line{min-height:0.7em;white-space:pre-wrap}
+.fb-ai-message strong{font-weight:700}
+.fb-ai-message code{white-space:pre-wrap;overflow-wrap:anywhere}
