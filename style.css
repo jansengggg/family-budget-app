@@ -25,3 +25,5 @@
 .fb-ai-line{min-height:0.7em;white-space:pre-wrap}
 .fb-ai-message strong{font-weight:700}
 .fb-ai-message code{white-space:pre-wrap;overflow-wrap:anywhere}
+/* v1.9 tracker progress */
+progress{width:100%;height:12px;accent-color:#16845b} .card .card{min-width:0}
