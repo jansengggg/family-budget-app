@@ -1,0 +1,2 @@
+FINOS ALPHA 1 — DESIGN PREVIEW ONLY
+Upload all files in this package to finos-v2.0 ONLY, including api/chat.mjs. Never merge this package into main: config and API are deliberately disabled. Preview uses local browser storage, separate key from old demo, fake FX and sample data. No live authentication, MFA, AI, cloud push or email testing. Original production configuration stays on main. Before stable release restore production integrations deliberately and run regression tests. No schema changes. No PC required after Vercel deployment.
