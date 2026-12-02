@@ -1,0 +1,2 @@
+FinOS v2.0 Alpha 2 — isolated design preview
+Upload app.js, style.css, theme.js, index.html, manifest.json and config.js to finos-v2.0 only. Do not merge into main. Keep API and service worker disabled as in Alpha 1. Load sample data for fictional examples; this replaces local demo records. Dashboard amount masking is visual only, not a security feature. Net worth uses current AED tracked balances; other currencies are separate. Cloud account settings and AI processing remain disabled. Browser testing required.
